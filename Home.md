@@ -4,7 +4,6 @@ Sorry but this wiki may use some machine translation, as the main maintainer is 
 
 You might want to read these:
  - [Quickstart](Quickstart)
- - [Bots](Bots)
  - [Events](Events)
  - [Commands](Commands)
  - [Plugins](Plugins)
