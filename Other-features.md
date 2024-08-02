@@ -3,4 +3,4 @@ In Hvicorn, there are some features that are not commonly used because they are 
 
 # Bypass GFW SNI blocking
 In 2024/6, Hack.chat was DNS-polluted in China. This feature can be enabled by using `hvicorn.bot.sync_client.BYPASS_GFW_SNI = True` or `hvicorn.bot.async_client.BYPASS_GFW_SNI = True` to run Hvicorn within China.
-However, this feature points the connection to an IP address, which does not match the hostname, so SSL verification must be disabled, which can make man-in-the-middle attacks very easy.
+However, this feature points the connection to an IP address, which does not match the hostname, so SSL verification must be disabled, which can make MitM(man-in-the-middle) attacks very easy.
