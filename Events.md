@@ -18,7 +18,7 @@ In v0.1.0, the currently available Request-Side Models are:
 - CustomRequest
 
 ## Response-Side
-In v0.0.5, the currently available Response-Side Models are: 
+In v0.1.0, the currently available Response-Side Models are: 
 - CaptchaPackage
 - ChangeNickPackage
 - ChatPackage
