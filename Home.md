@@ -7,4 +7,4 @@ You might want to read these:
  - [Events](Events)
  - [Commands](Commands)
  - [Plugins](Plugins)
- - [Other features](Other-features)
+ - [Optional features](Optional-features)
