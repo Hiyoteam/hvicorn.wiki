@@ -6,7 +6,7 @@ Pydantic's Models give us better type-checking, while encountering a determinist
 
 # Currently available Models?
 ## Request-Side
-In v0.1.0, the currently available Request-Side Models are: 
+In v0.1.1, the currently available Request-Side Models are: 
 - ChangeColorRequest
 - ChangeNickRequest
 - ChatRequest
@@ -16,9 +16,10 @@ In v0.1.0, the currently available Request-Side Models are:
 - UpdateMessageRequest
 - WhisperRequest
 - CustomRequest
+- PingRequest
 
 ## Response-Side
-In v0.1.0, the currently available Response-Side Models are: 
+In v0.1.1, the currently available Response-Side Models are: 
 - CaptchaPackage
 - ChangeNickPackage
 - ChatPackage
