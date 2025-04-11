@@ -1,1 +1,1 @@
-&copy; 2024 Hiyoteam. Under MIT License.
+&copy; 2024-2025 Hiyoteam. Under MIT License.
